@@ -31,11 +31,12 @@ Geospatial Data Analyst, GIS Specialist, and PhD Candidate in Soil Science with 
 
 ---
 
-### Featured Public Repository
+### Featured Public Repositories
 
-- **[apa-rio-uberaba-fire-analysis](https://github.com/jupedrosocsa-gif/apa-rio-uberaba-fire-analysis)** — Python workflow for analyzing land-use conflicts and wildfire vulnerability in the Rio Uberaba Environmental Protection Area (APA), including spatial gradient analysis, statistical correlations, and precipitation dynamics.
+- **[luci-mg-gee](https://github.com/jupedrosocsa-gif/luci-mg-gee)** ([Live App](https://luci-mg-app.onrender.com/)) — Google Earth Engine (GEE) application for multitemporal land-use conflict modeling (`1985–2024`, 30 m) across all 853 municipalities of Minas Gerais, integrating MapBiomas Collection 10 and Embrapa Land Capability.
+- **[apa-rio-uberaba-fire-analysis](https://github.com/jupedrosocsa-gif/apa-rio-uberaba-fire-analysis)** — Python/GEE workflow for analyzing land-use conflicts and wildfire vulnerability in the Rio Uberaba Environmental Protection Area (APA), including spatial gradient analysis, statistical correlations, and precipitation dynamics.
 
-*(Additional repositories on soil geostatistics, pasture degradation diagnosis, and GEE land-use conflict apps are currently in active research/institutional development and will be published as manuscripts and deliverables are finalized.)*
+*(Additional repositories on soil geostatistics, pasture degradation diagnosis, and municipal spatial data governance are currently in active research/institutional development and will be published as manuscripts and deliverables are finalized.)*
 
 ---
 
